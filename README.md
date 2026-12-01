@@ -6,16 +6,16 @@ I study learning and inference on BrainChip's AKD1500 and Apple's Neural Engine,
 
 ### Latest from the notebook
 
-<a href="https://midasmulli.github.io/lab-notebook/entries/2026-11-29-akd1500-visual-memory-mug/"><img src="https://midasmulli.github.io/lab-notebook/assets/visual-memory/mug-crop.jpg" width="420" alt="The mug is misclassified, 25 stored connections are replaced, then another view is recognized"></a>
+<a href="https://midasmulli.github.io/lab-notebook/entries/2026-12-01-akd1500-mario-empty-memory-own-eyes/"><img src="https://midasmulli.github.io/lab-notebook/assets/2026-12-01-akd1500-mario-empty-memory-own-eyes/card.jpg" width="420" alt="A raw Mario screen beside the chip's 960-bit view of it"></a>
 
-Two moments from the film; the notebook entry has the full panels and limits.
+A raw Mario screen and the chip's own 960-bit view of it; the notebook entry has the full run and limits.
 
-- **[Two AKD1500 cores played Pong at 60 Hz, then a paddle learned from its own misses](https://midasmulli.github.io/lab-notebook/entries/2026-11-30-akd1500-pong-match-and-live-learning/)** (2026-11-30): 188 of 188 paired decisions on time in a frozen match; live paddles returned 16 of 16 and 8 of 8 first serves versus 0 for learning-off shams. Designed cues, host-computed labels.
-- **[An AKD1500 cleared Mario World 1-1 at 60 Hz with host-installed examples and no learning](https://midasmulli.github.io/lab-notebook/entries/2026-11-29-akd1500-mario-world-1-1-60hz/)** (2026-11-29): 90 of 90 decisions on time, flag on tick 1,078. One standard start.
-- **[An AKD1500 learned two filter parts. Teaching their spatial relationship remains open](https://midasmulli.github.io/lab-notebook/entries/2026-11-29-akd1500-convolution-parts-relation-open/)** (2026-11-29): both parts learned; a host-installed filter scored 7 of 7 and 0 of 37; two attempts to teach the relation did not capture it.
-- **[An AKD1500 replaced 25 connections to learn a mug it had misclassified](https://midasmulli.github.io/lab-notebook/entries/2026-11-29-akd1500-visual-memory-mug/)** (2026-11-29): 25 connections replaced after a host-supplied label; same-session recall 80 of 120, below its 70% bar.
+- **[A vision network on the AKD1500 left a busy Jetson GPU job at full speed; the same network on the GPU cost it 13.8%](https://midasmulli.github.io/lab-notebook/entries/2026-12-01-akd1500-concurrency-gpu-stays-whole/)** (2026-12-01): same network at matched rates beside a GPU-bound job; on the chip the GPU job lost nothing and the chip held its timing. The cost moved to the CPU: 0.26 to 0.40 of one core, and a CPU job using all six cores lost 22 to 26%. Synthetic main jobs, one board.
+- **[An AKD1500 saw raw Mario frames with its own vision layers and went from an empty memory to the flag by trial and error, live at 60 Hz](https://midasmulli.github.io/lab-notebook/entries/2026-12-01-akd1500-mario-empty-memory-own-eyes/)** (2026-12-01): flag on attempt 33 after 32 on-chip lessons; every score and memory change matched the forecast. Fixed host rule, pre-trained vision layers, one level.
+- **[An AKD1500 learned Mario World 1-1 from its own deaths at 60 Hz, kept its original clear, and finished 3 of 4 unseen start delays](https://midasmulli.github.io/lab-notebook/entries/2026-11-30-akd1500-mario-learns-from-deaths/)** (2026-11-30): eight on-chip lessons; the 90 original screens stayed locked. Lessons chosen by a host-side search.
+- **[Two AKD1500 cores each learned Pong from their own misses in one match, then rallied to the cap](https://midasmulli.github.io/lab-notebook/entries/2026-11-30-akd1500-two-learners-pong/)** (2026-11-30): four lessons, then two full 20 second rallies. Designed cues, host-computed labels.
 
-[All notebook entries](https://midasmulli.github.io/lab-notebook/), including the earlier AKD1500 label-free atlas and error-gated teaching entries (2026-11-16).
+[All notebook entries](https://midasmulli.github.io/lab-notebook/), including the earlier Pong match, Mario World 1-1 clear, convolution parts, visual memory, label-free atlas and error-gated teaching entries.
 
 The aim is useful capability with inspectable evidence: matched controls, stated conditions, preserved failures and a clear line between measurements and the next idea.
 
